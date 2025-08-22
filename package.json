@@ -1,0 +1,17 @@
+{
+  "name": "recursos-sii-funciones",
+  "version": "1.0.0",
+  "description": "Funciones para interactuar con servicios del SII",
+  "scripts": {
+    "session": "node sii-session.js"
+  },
+  "keywords": ["sii", "chile", "api", "funciones", "sesion", "consulta"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
