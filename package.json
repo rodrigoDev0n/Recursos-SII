@@ -5,7 +5,7 @@
   "scripts": {
     "session": "node sii-session.js"
   },
-  "keywords": ["sii", "chile", "api", "funciones", "sesion", "consulta"],
+  "keywords": ["sii", "chile", "api", "funciones", "guia", "sesion", "consulta", "autenticacion"],
   "author": "",
   "license": "MIT",
   "dependencies": {
